@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sabarikportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://sabariks.web.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sabarishanmugapriyan-k/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/cAWmSD6bNx/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:sabariks092@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -259,7 +259,7 @@ I'm a **Software Engineer** from **Puducherry & Tamil Nadu, India**. I build web
 
 <p align="center">
   <b>Have a role, a project or an idea you haven't fully shaped yet? Let's talk. 🚀</b><br/><br/>
-  <a href="https://sabarikportfolio.vercel.app/#contact"><img src="https://img.shields.io/badge/Get_in_touch-7C5CFF?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact" /></a>
+  <a href="https://sabariks.web.app/#contact"><img src="https://img.shields.io/badge/Get_in_touch-7C5CFF?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer" />
