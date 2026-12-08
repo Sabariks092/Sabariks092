@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://sabarikportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sabarishanmugapriyan-k/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/SabariShanmugaPriyanK"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/cAWmSD6bNx/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:sabariks092@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Sabariks092&style=for-the-badge&color=7c5cff&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
@@ -20,8 +20,6 @@
 ---
 
 ## 👋 About Me
-
-<img align="right" width="380" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabariks092&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 I'm a **Software Engineer** from **Puducherry & Tamil Nadu, India**. I build web apps, mobile apps, desktop software and the backends that power them, and I stay with a product from the first idea through deployment and maintenance.
 
@@ -32,8 +30,6 @@ I'm a **Software Engineer** from **Puducherry & Tamil Nadu, India**. I build web
 - 📦 Published **[one-image-optimizer](https://www.npmjs.com/package/one-image-optimizer)** on npm and two **Edge add-ons**
 - 🏆 **Hall of Fame 2025**, Soul Sync · Simplar Academy
 - 💼 Open to **full-time roles**, **freelance work** and **collaborations**
-
-<br clear="right" />
 
 ---
 
@@ -115,7 +111,7 @@ I'm a **Software Engineer** from **Puducherry & Tamil Nadu, India**. I build web
 </table>
 
 ---
-
+<!--
 ## 💼 Experience
 
 <table>
@@ -147,6 +143,7 @@ I'm a **Software Engineer** from **Puducherry & Tamil Nadu, India**. I build web
 
 ---
 
+ HIDDEN: Featured Work and Education. To show them again, delete this line and the closing arrow line below.
 ## 🚀 Featured Work
 
 <table>
@@ -240,22 +237,22 @@ I'm a **Software Engineer** from **Puducherry & Tamil Nadu, India**. I build web
 **B.E. Computer Science and Engineering** · Surya Group of Institutions, Villupuram · *2020 – 2024* · **CGPA 7.71**
 
 ---
+-->
 
 ## 📊 GitHub & LeetCode Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sabariks092&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Sabariks092&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sabariks092&theme=tokyonight" alt="GitHub profile summary" />
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/SabariShanmugaPriyanK">
-    <img src="https://leetcard.jacoblin.cool/SabariShanmugaPriyanK?ext=heatmap&theme=dark&font=Fira%20Code" alt="LeetCode stats" />
-  </a>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sabariks092&theme=tokyonight" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sabariks092&theme=tokyonight" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sabariks092&bg_color=1a1b27&color=c0caf5&line=7c5cff&point=ffffff&area=true&area_color=7c5cff&hide_border=true" alt="Activity graph" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=Sabariks092&theme=tokyonight&hide_border=true&card_height=200" alt="GitHub streak" />
+  <a href="https://leetcode.com/u/cAWmSD6bNx/"><img width="49%" src="https://leetcard.jacoblin.cool/cAWmSD6bNx?theme=dark&font=Fira%20Code&border=0&radius=6" alt="LeetCode stats" /></a>
 </p>
 
 ---
