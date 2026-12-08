@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sabarikportfolio.vercel.app/">
+  <a href="https://sabariks.web.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=8B7CFF&center=true&vCenter=true&width=720&lines=I+build+things+people+can+actually+use;From+the+first+screen+to+the+server+behind+it;React+%E2%80%A2+Next.js+%E2%80%A2+React+Native+%E2%80%A2+Node.js;Eat%2C+Sleep%2C+Build+%26+Deploy%2C+Repeat." alt="Typing intro" />
   </a>
 </p>
@@ -24,13 +24,11 @@
 I'm a **Software Engineer** from **Puducherry & Tamil Nadu, India**. I build web apps, mobile apps, desktop software and the backends that power them, and I stay with a product from the first idea through deployment and maintenance.
 
 - 🏢 Currently working as **Full Stack Developer** at [Achariya World Class Education](https://www.achariya.in/)
-<!--
-- 🚀 Shipped **10+ production platforms**: LMS, exam portals, careers portals, partner programs and e-commerce
+<!-- - 🚀 Shipped **10+ production platforms**: LMS, exam portals, careers portals, partner programs and e-commerce
 - 📱 Currently building **Lot More Wins**, a loyalty and referral network (React Native, Next.js, PostgreSQL)
 - 🏃 Side project: **Cardigo**, an offline-first cardio tracker with a native recording engine
 - 📦 Published **[one-image-optimizer](https://www.npmjs.com/package/one-image-optimizer)** on npm and two **Edge add-ons**
-- 🏆 **Hall of Fame 2025**, Soul Sync · Simplar Academy
--->
+- 🏆 **Hall of Fame 2025**, Soul Sync · Simplar Academy -->
 - 💼 Open to **Full-time roles**, **Freelance work** and **Collaborations**
 
 ---
